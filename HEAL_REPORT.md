@@ -1,6 +1,6 @@
 # TVBox 自愈运行报告
 
-- 运行时间：2026-12-21 04:06:50 +0800
+- 运行时间：2026-12-21 07:36:38 +0800
 - 本轮动作：**config.json 无变化（健康源与上一版一致）**
 - 当前激活点播源：https://byshino.github.io/tvbox-mirror/clean-selfhost.json
 - 镜像组选择：clean-selfhost→liu673cn-box
@@ -11,11 +11,11 @@
 
 | 源 ID | 类型 | 优先级 | HTTP | 延迟ms | 结果 | 数量 | 说明 |
 |---|---|---|---|---|---|---|---|
-| clean-selfhost | json | 1 | 200 | 32 | 健康 | 200 | OK |
-| clean-mirror-v2 | json | 2 | 200 | 32 | 健康 | 210 | OK |
-| selfhost-snapshot | json | 3 | 200 | 41 | 健康 | 234 | OK |
-| liu673cn-ghpages | json | 3 | 200 | 61 | 健康 | 234 | OK |
-| live-good | m3u | 1 | 200 | 31 | 健康 | 714 | OK |
+| clean-selfhost | json | 1 | 200 | 20 | 健康 | 200 | OK |
+| clean-mirror-v2 | json | 2 | 200 | 199 | 健康 | 210 | OK |
+| liu673cn-ghpages | json | 3 | 200 | 36 | 健康 | 234 | OK |
+| selfhost-snapshot | json | 3 | 200 | 211 | 健康 | 234 | OK |
+| live-good | m3u | 1 | 200 | 38 | 健康 | 714 | OK |
 
 ## 机制说明
 
